@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GreenBites | Human–Computer Interaction</title>
+    <title>Green Bytes</title>
     <link rel="icon" href="Resources/logo1.png" type="image/png">
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -632,14 +632,6 @@
                 filter: drop-shadow(0 15px 30px rgba(0,0,0,0.5));
             }
         }
-    
-        /* Portfolio edition: anonymised team portraits and aggregate results. */
-        .member-initials { display:grid; place-items:center; background:#e3eade; color:#385540; font-size:2rem; font-weight:700; margin-left:auto; margin-right:auto; }
-        .metrics-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:1rem; margin:2rem 0; }
-        .metric { padding:1.1rem; border-radius:16px; background:#f7f8f2; border:1px solid #dfe5da; text-align:center; }
-        .metric strong { display:block; font-family:Poppins,sans-serif; font-size:clamp(1.25rem,3vw,2rem); color:#385540; }
-        .metric span { display:block; font-size:.9rem; color:var(--text-light); }
-        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; } .js-scroll-anim { opacity:1 !important; transform:none !important; } }
     </style>
 </head>
 <body>
@@ -658,48 +650,56 @@
 
         <ul class="menu js-menu-links">
             <li><a href="#hero">Home</a></li>
-            <li><a href="#descrizione">Project</a></li>
-            <li><a href="#gallery">Prototype</a></li>
+            <li><a href="#descrizione">Progetto</a></li>
+            <li><a href="#gallery">Anteprima</a></li>
             <li><a href="#timeline">Roadmap</a></li>
-            <li><a href="#results">Results</a></li>
             <li><a href="#team">Team</a></li>
         </ul>
     </nav>
 
     <header id="hero">
         <div class="hero-text">
-            <h1>GreenBites</h1>
+            <h1>Green Bytes</h1>
             <p class="subtitle">Take a Bite Towards Change.</p>
             
             <div class="btn-container">
-                <a href="#gallery" class="btn btn-primary"><i class="fa-solid fa-mobile-screen"></i> Explore the prototype</a>
-                <a href="#results" class="btn btn-success"><i class="fa-solid fa-chart-simple"></i> Evaluation results</a>
-                <a href="https://github.com/matteobotti03/GreenBites" target="_blank" rel="noopener noreferrer" class="btn btn-github"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://www.figma.com/proto/FZpWxa2C5IcfKbRaokiZiR/prototipo-high-fidelity?node-id=0-1&t=xytRBTm2iHQdZNU5-1" target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-figma"></i> Prototipo
+                </a>
+                
+                <a href="https://github.com/matteobotti03/GreenBites" target="_blank" class="btn btn-github">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+
+                <a href="Presentazione Finale.pdf" target="_blank" class="btn btn-success">
+                    <i class="fa-regular fa-file-pdf"></i> Report Finale
+                </a>
+
             </div>
         </div>
         
         <div class="hero-image-container">
-            <img src="Resources/logo.png" alt="GreenBites project logo" class="project-logo">
+            <img src="Resources/logo.png" alt="Logo Progetto Green Bytes" class="project-logo">
         </div>
     </header>
 
     <section id="descrizione" class="section-container">
-        <h2>The Project</h2>
+        <h2>Il Progetto</h2>
         <div style="font-size: 1.1rem; color: var(--text-light);">
             <p>
-                <strong>GreenBites</strong> is a digital concept designed for university students living away from home, exploring how reducing food waste can become a simple and rewarding habit.
+                <strong>GreenBites</strong> è la soluzione digitale pensata per gli studenti universitari fuorisede, trasformando la riduzione dello spreco alimentare in un'abitudine semplice e gratificante.
             </p>
             <p>
-                The name evokes small bites and small actions. The proposed experience supports <em>smart shopping planning</em> and <em>pantry management</em>, suggesting creative recipes to use ingredients that might otherwise go to waste.
+                Il nome richiama i "bites": piccoli morsi, piccole azioni. La piattaforma ti guida dalla <em>pianificazione smart</em> della spesa fino alla <em>gestione della dispensa</em>, offrendo ricette creative per salvare il cibo.
             </p>
             <p> 
-                The concept also explores environmental awareness, food storage tips and a zero-waste community. The result is a high-fidelity Figma prototype, not a released mobile application.
+                Non solo utilità, ma consapevolezza: monitora il tuo impatto ecologico, scopri tips sulla conservazione e connettiti con la community zero-waste.
             </p>
         </div>
     </section>
 
     <section id="gallery" class="section-container">
-        <h2>Prototype Preview</h2>
+        <h2>Anteprima App</h2>
         <div class="gallery-wrapper">
             <div class="gallery-item"><img src="Resources/screen1.png" alt="Screen 1"></div>
             <div class="gallery-item"><img src="Resources/screen2.png" alt="Screen 2"></div>
@@ -717,98 +717,138 @@
     </section>
 
     <section id="timeline" style="padding-top: 4rem;">
-        <h2>Design Process</h2>
+        <h2>Roadmap</h2>
         <div class="timeline">
             <div class="timeline-item left js-scroll-anim" data-step="1">
                 <div class="content">
                     <h3><i class="fa-solid fa-magnifying-glass" style="color: var(--primary-color);"></i> Needfinding</h3>
-                    <p>Research into users and their context, including a survey and interviews.</p>
-                    
+                    <p>Analisi profonda degli utenti e del contesto.</p>
+                    <div class="timeline-actions">
+                        <a href="C1/Needfinding_GreenBytes.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Documento
+                        </a>
+                        <a href="https://github.com/matteobotti03/GreenBites/tree/main/C1" class="btn-timeline btn-repo" target="_blank">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                    </div>
                 </div>
             </div>
 
             <div class="timeline-item right js-scroll-anim" data-step="2">
                 <div class="content">
                     <h3><i class="fa-solid fa-bullseye" style="color: var(--primary-color);"></i> Refinement</h3>
-                    <p>Refining the scope through a focus group and synthesis of user needs.</p>
-                      
+                    <p>Focalizzazione dell'ambito.</p>
+                      <div class="timeline-actions">
+                        <a href="C2/Refinement & Focus.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Documento
+                        </a>
+                        <a href="https://github.com/matteobotti03/GreenBites/tree/main/C2" class="btn-timeline btn-repo" target="_blank">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                    </div>
                 </div>
             </div>
 
             <div class="timeline-item left js-scroll-anim" data-step="3">
                 <div class="content">
                     <h3><i class="fa-solid fa-pencil" style="color: var(--primary-color);"></i> Storyboard</h3>
-                    <p>Defining tasks and scenarios, then sketching the first interface concepts.</p>
-                      
+                    <p>Primi sketch dell'interfaccia.</p>
+                      <div class="timeline-actions">
+                        <a href="C3/Task, Storyboard e Prototipi.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Documento
+                        </a>
+                        <a href="https://github.com/matteobotti03/GreenBites/tree/main/C3" class="btn-timeline btn-repo" target="_blank">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                    </div>
                 </div>
             </div>
 
             <div class="timeline-item right js-scroll-anim" data-step="4">
                 <div class="content">
-                    <h3><i class="fa-solid fa-mobile-screen" style="color: var(--primary-color);"></i> Medium-fidelity prototype</h3>
-                    <p>Developing an interactive prototype and refining interface flows.</p>
-                      
+                    <h3><i class="fa-solid fa-mobile-screen" style="color: var(--primary-color);"></i> Prototipo MF</h3>
+                    <p>Sviluppo prototipo interattivo.</p>
+                      <div class="timeline-actions">
+                        <a href="C4/Prototipo_MF.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Documento
+                        </a>
+                        <a href="https://github.com/matteobotti03/GreenBites/tree/main/C4" class="btn-timeline btn-repo" target="_blank">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                    </div>
                 </div>
             </div>
             
             <div class="timeline-item left js-scroll-anim" data-step="5">
                 <div class="content">
-                    <h3><i class="fa-solid fa-clipboard-check" style="color: var(--primary-color);"></i> Heuristic Evaluation</h3>
-                    <p>Peer evaluation of the SpinGo project using usability heuristics.</p>
-                      
+                    <h3><i class="fa-solid fa-clipboard-check" style="color: var(--primary-color);"></i> Valutazione Euristica</h3>
+                    <p>Valutazione del progetto SpinGo (Team 30%usability).</p>
+                      <div class="timeline-actions">
+                        <a href="C5/GreenBytes_ValutazioneEuristica.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Documento
+                        </a>
+                        <a href="https://github.com/matteobotti03/GreenBites/tree/main/C5" class="btn-timeline btn-repo" target="_blank">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                    </div>
                 </div>
             </div>
 
             <div class="timeline-item right js-scroll-anim" data-step="6">
                 <div class="content">
-                    <h3><i class="fa-solid fa-flag-checkered" style="color: var(--primary-color);"></i> Final Prototype & Testing</h3>
-                    <p>Refining the high-fidelity prototype and evaluating it through usability testing.</p>
-                      
+                    <h3><i class="fa-solid fa-flag-checkered" style="color: var(--primary-color);"></i> Consegna Finale</h3>
+                    <p>Prototipo High Fidelity e Usability Testing.</p>
+                      <div class="timeline-actions">
+                        
+                        <a href="C6/Report Correzione Prototipo.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Correzione Prototipo
+                        </a>
+
+                        <a href="C6/Protocollo Usability Testing.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Protocollo Usability Testing
+                        </a>
+
+                        <a href="C6/UsabilityTesting.pdf" class="btn-timeline btn-doc" target="_blank">
+                            <i class="fa-regular fa-file-pdf"></i> Documento
+                        </a>
+
+                        <a href="https://github.com/matteobotti03/GreenBites/tree/main/C6" class="btn-timeline btn-repo" target="_blank">
+                            <i class="fa-brands fa-github"></i> Repository
+                        </a>
+                    </div>
                 </div>
             </div>                
         </div>
     </section>
 
-    <section id="results" class="section-container">
-        <h2>Evaluation Results</h2>
-        <div class="metrics-grid">
-            <div class="metric"><strong>140</strong><span>Survey respondents</span></div>
-            <div class="metric"><strong>6</strong><span>Usability test participants</span></div>
-            <div class="metric"><strong>7</strong><span>Tasks per participant</span></div>
-            <div class="metric"><strong>80.83/100</strong><span>Mean SUS score</span></div>
-        </div>
-        <p>These are aggregate results from the original academic evaluation. The System Usability Scale (SUS) measures perceived usability; these results do not establish an actual reduction in food waste.</p>
-        <p><strong>Academic project grade (Matteo Botti): 30/30.</strong></p>
-    </section>
-
     <section id="team" class="section-container" style="background: transparent; box-shadow: none; border: none;">
-        <h2>The GreenBytes Team</h2>
-        <p style="text-align: center; color: var(--text-light); margin-bottom: 20px;">Politecnico di Milano · Foundations of Human–Computer Interaction · 2025–2026</p>
+        <h2>Il Nostro Team</h2>
+        <p style="text-align: center; color: var(--text-light); margin-bottom: 20px;">Politecnico di Milano - HCI 2025/2026</p>
         
         <div class="team-grid">
             <div class="team-member-card js-scroll-anim">
-                <div class="member-photo member-initials" aria-hidden="true">LA</div>
-                <div class="member-name">Linda Amantia</div>
+                <img src="Resources/linda.png" alt="Linda" class="member-photo">
+                <div class="member-name">Amantia Linda</div>
             </div>
             <div class="team-member-card js-scroll-anim">
-                <div class="member-photo member-initials" aria-hidden="true">MB</div>
-                <div class="member-name">Matteo Botti</div>
+                <img src="Resources/matteo.png" alt="Matteo" class="member-photo">
+                <div class="member-name">Botti Matteo</div>
             </div>
             <div class="team-member-card js-scroll-anim">
-                <div class="member-photo member-initials" aria-hidden="true">OB</div>
-                <div class="member-name">Omar Boulahrajane</div>
+                <img src="Resources/omar.png" alt="Omar" class="member-photo">
+                <div class="member-name">Boulahrajane Omar</div>
             </div>
             <div class="team-member-card js-scroll-anim">
-                <div class="member-photo member-initials" aria-hidden="true">PM</div>
-                <div class="member-name">Paolo Martino</div>
+                <img src="Resources/paolo.png" alt="Paolo" class="member-photo">
+                <div class="member-name">Martino Paolo</div>
             </div>
             <div class="team-member-card js-scroll-anim">
-                <div class="member-photo member-initials" aria-hidden="true">AM</div>
-                <div class="member-name">Andrea Mascolo</div>
+                <img src="Resources/andrea.png" alt="Andrea" class="member-photo">
+                <div class="member-name">Mascolo Andrea</div>
             </div>
             <div class="team-member-card js-scroll-anim">
-                <div class="member-photo member-initials" aria-hidden="true">LR</div>
-                <div class="member-name">Ludovico Reggianini</div>
+                <img src="Resources/ludo.png" alt="Ludovico" class="member-photo">
+                <div class="member-name">Reggianini Ludovico</div>
             </div>
         </div>
     </section>
@@ -818,7 +858,7 @@
             <i class="fa-solid fa-leaf"></i>
         </div>
         <p>&copy; 2026 <strong>GREEN BYTES</strong> Project.</p>
-        <p style="font-size: 0.8rem; margin-top: 10px;">Designed for a cleaner future. Portfolio edition of a collaborative academic project.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px;">Designed for cleaner future.</p>
     </footer>
 
     <script>
